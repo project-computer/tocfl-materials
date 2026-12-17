@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:17:14.883Z",
+  "generatedAt": "2026-12-17T06:18:14.335Z",
   "packs": [
     {
       "id": "local-a-en-listening",
@@ -20,7 +20,11 @@
         "type": "application/pdf",
         "url": "band-a/shared/ls_mock5_test_BandA_answer.pdf"
       },
-      "answerKeyData": "/home/click/Desktop/project-computer/tocfl-materials/band-a/shared/ls_mock5_test_BandA_answer.json",
+      "answerKeyData": {
+        "name": "ls_mock5_test_BandA_answer.json",
+        "type": "application/json",
+        "url": "band-a/shared/ls_mock5_test_BandA_answer.json"
+      },
       "transcript": {
         "name": "ls_mock5_test_BandA_listen.pdf",
         "type": "application/pdf",
@@ -328,7 +332,11 @@
         "type": "application/pdf",
         "url": "band-a/shared/rd_mock5_test_BandA_answer.pdf"
       },
-      "answerKeyData": "/home/click/Desktop/project-computer/tocfl-materials/band-a/shared/rd_mock5_test_BandA_answer.json",
+      "answerKeyData": {
+        "name": "rd_mock5_test_BandA_answer.json",
+        "type": "application/json",
+        "url": "band-a/shared/rd_mock5_test_BandA_answer.json"
+      },
       "audio": []
     },
     {
@@ -350,7 +358,11 @@
         "type": "application/pdf",
         "url": "band-a/shared/ls_mock5_test_BandA_answer.pdf"
       },
-      "answerKeyData": "/home/click/Desktop/project-computer/tocfl-materials/band-a/shared/ls_mock5_test_BandA_answer.json",
+      "answerKeyData": {
+        "name": "ls_mock5_test_BandA_answer.json",
+        "type": "application/json",
+        "url": "band-a/shared/ls_mock5_test_BandA_answer.json"
+      },
       "transcript": {
         "name": "ls_mock5_test_BandA_listen.pdf",
         "type": "application/pdf",
@@ -658,7 +670,11 @@
         "type": "application/pdf",
         "url": "band-a/shared/rd_mock5_test_BandA_answer.pdf"
       },
-      "answerKeyData": "/home/click/Desktop/project-computer/tocfl-materials/band-a/shared/rd_mock5_test_BandA_answer.json",
+      "answerKeyData": {
+        "name": "rd_mock5_test_BandA_answer.json",
+        "type": "application/json",
+        "url": "band-a/shared/rd_mock5_test_BandA_answer.json"
+      },
       "audio": []
     },
     {
@@ -680,7 +696,11 @@
         "type": "application/pdf",
         "url": "band-b/ls_mock5_test_BandB_answer.pdf"
       },
-      "answerKeyData": "/home/click/Desktop/project-computer/tocfl-materials/band-b/ls_mock5_test_BandB_answer.json",
+      "answerKeyData": {
+        "name": "ls_mock5_test_BandB_answer.json",
+        "type": "application/json",
+        "url": "band-b/ls_mock5_test_BandB_answer.json"
+      },
       "transcript": {
         "name": "ls_mock5_test_BandB_listen.pdf",
         "type": "application/pdf",
@@ -1063,7 +1083,11 @@
         "type": "application/pdf",
         "url": "band-b/rd_mock5_test_BandB_answer.pdf"
       },
-      "answerKeyData": "/home/click/Desktop/project-computer/tocfl-materials/band-b/rd_mock5_test_BandB_answer.json",
+      "answerKeyData": {
+        "name": "rd_mock5_test_BandB_answer.json",
+        "type": "application/json",
+        "url": "band-b/rd_mock5_test_BandB_answer.json"
+      },
       "audio": []
     },
     {
@@ -1085,7 +1109,11 @@
         "type": "application/pdf",
         "url": "band-c/ls_mock_test_BandC_answer.pdf"
       },
-      "answerKeyData": "/home/click/Desktop/project-computer/tocfl-materials/band-c/ls_mock_test_BandC_answer.json",
+      "answerKeyData": {
+        "name": "ls_mock_test_BandC_answer.json",
+        "type": "application/json",
+        "url": "band-c/ls_mock_test_BandC_answer.json"
+      },
       "transcript": {
         "name": "ls_mock_test_BandC_listen.pdf",
         "type": "application/pdf",
@@ -1458,7 +1486,11 @@
         "type": "application/pdf",
         "url": "band-c/rd_mock_test_BandC_answer.pdf"
       },
-      "answerKeyData": "/home/click/Desktop/project-computer/tocfl-materials/band-c/rd_mock_test_BandC_answer.json",
+      "answerKeyData": {
+        "name": "rd_mock_test_BandC_answer.json",
+        "type": "application/json",
+        "url": "band-c/rd_mock_test_BandC_answer.json"
+      },
       "audio": []
     }
   ]
