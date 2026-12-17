@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:38:53.300Z",
+  "generatedAt": "2026-12-17T09:56:51.111Z",
   "packs": [
     {
       "id": "local-a-en-listening",
@@ -674,6 +674,136 @@
         "name": "rd_mock5_test_BandA_answer.json",
         "type": "application/json",
         "url": "band-a/shared/rd_mock5_test_BandA_answer.json"
+      },
+      "audio": []
+    },
+    {
+      "id": "local-a-zh-reading-mock10",
+      "title": "TOCFL Band A · Reading (Chinese) · Mock 10",
+      "band": "A",
+      "section": "reading",
+      "language": "Chinese",
+      "questionCount": 50,
+      "timeLimitMinutes": 60,
+      "createdAt": "2026-12-17T09:56:07.461Z",
+      "testBook": {
+        "name": "rd_mock10_test_BandA_zh_t.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock10_test_BandA_zh_t.pdf"
+      },
+      "answerKey": {
+        "name": "rd_mock10_test_BandA_zh_answer.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock10_test_BandA_zh_answer.pdf"
+      },
+      "answerKeyData": {
+        "name": "rd_mock10_test_BandA_zh_answer.json",
+        "type": "application/json",
+        "url": "band-a/zh/rd_mock10_test_BandA_zh_answer.json"
+      },
+      "audio": []
+    },
+    {
+      "id": "local-a-zh-reading-mock6",
+      "title": "TOCFL Band A · Reading (Chinese) · Mock 6",
+      "band": "A",
+      "section": "reading",
+      "language": "Chinese",
+      "questionCount": 50,
+      "timeLimitMinutes": 60,
+      "createdAt": "2026-12-17T09:56:06.993Z",
+      "testBook": {
+        "name": "rd_mock6_test_BandA_zh_t.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock6_test_BandA_zh_t.pdf"
+      },
+      "answerKey": {
+        "name": "rd_mock6_test_BandA_zh_answer.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock6_test_BandA_zh_answer.pdf"
+      },
+      "answerKeyData": {
+        "name": "rd_mock6_test_BandA_zh_answer.json",
+        "type": "application/json",
+        "url": "band-a/zh/rd_mock6_test_BandA_zh_answer.json"
+      },
+      "audio": []
+    },
+    {
+      "id": "local-a-zh-reading-mock7",
+      "title": "TOCFL Band A · Reading (Chinese) · Mock 7",
+      "band": "A",
+      "section": "reading",
+      "language": "Chinese",
+      "questionCount": 50,
+      "timeLimitMinutes": 60,
+      "createdAt": "2026-12-17T09:56:07.112Z",
+      "testBook": {
+        "name": "rd_mock7_test_BandA_zh_t.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock7_test_BandA_zh_t.pdf"
+      },
+      "answerKey": {
+        "name": "rd_mock7_test_BandA_zh_answer.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock7_test_BandA_zh_answer.pdf"
+      },
+      "answerKeyData": {
+        "name": "rd_mock7_test_BandA_zh_answer.json",
+        "type": "application/json",
+        "url": "band-a/zh/rd_mock7_test_BandA_zh_answer.json"
+      },
+      "audio": []
+    },
+    {
+      "id": "local-a-zh-reading-mock8",
+      "title": "TOCFL Band A · Reading (Chinese) · Mock 8",
+      "band": "A",
+      "section": "reading",
+      "language": "Chinese",
+      "questionCount": 50,
+      "timeLimitMinutes": 60,
+      "createdAt": "2026-12-17T09:56:07.234Z",
+      "testBook": {
+        "name": "rd_mock8_test_BandA_zh_t.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock8_test_BandA_zh_t.pdf"
+      },
+      "answerKey": {
+        "name": "rd_mock8_test_BandA_zh_answer.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock8_test_BandA_zh_answer.pdf"
+      },
+      "answerKeyData": {
+        "name": "rd_mock8_test_BandA_zh_answer.json",
+        "type": "application/json",
+        "url": "band-a/zh/rd_mock8_test_BandA_zh_answer.json"
+      },
+      "audio": []
+    },
+    {
+      "id": "local-a-zh-reading-mock9",
+      "title": "TOCFL Band A · Reading (Chinese) · Mock 9",
+      "band": "A",
+      "section": "reading",
+      "language": "Chinese",
+      "questionCount": 50,
+      "timeLimitMinutes": 60,
+      "createdAt": "2026-12-17T09:56:07.350Z",
+      "testBook": {
+        "name": "rd_mock9_test_BandA_zh_t.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock9_test_BandA_zh_t.pdf"
+      },
+      "answerKey": {
+        "name": "rd_mock9_test_BandA_zh_answer.pdf",
+        "type": "application/pdf",
+        "url": "band-a/zh/rd_mock9_test_BandA_zh_answer.pdf"
+      },
+      "answerKeyData": {
+        "name": "rd_mock9_test_BandA_zh_answer.json",
+        "type": "application/json",
+        "url": "band-a/zh/rd_mock9_test_BandA_zh_answer.json"
       },
       "audio": []
     },
