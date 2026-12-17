@@ -14,7 +14,8 @@ promptly.
 
 The `band-a/zh/` reading mocks 6–10 are original practice tests written for
 this repository (not official TOCFL exams), covering daily life, school,
-travel, health/food and work/friends at Band A level.
+travel, health/food and work/friends at Band A level. Their answer-key PDFs
+and JSON files include Thai explanations/translations for all 50 questions.
 
 ## Layout
 
